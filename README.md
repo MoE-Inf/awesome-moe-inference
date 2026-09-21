@@ -3,7 +3,6 @@
 
 A curated list of awesome papers about optimizing the inference of MoE-based LLMs.
 
-Last targeted review: **2026-09-20**. The list is selective, not an exhaustive ranking. New and revised arXiv labels use the first submission month; confirmed conference publications use the venue year. Cross-category references are intentional.
 
 ## Contents
 
