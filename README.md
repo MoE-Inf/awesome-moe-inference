@@ -390,6 +390,8 @@ A curated list of awesome papers about optimizing the inference of MoE-based LLM
 
 
 ### Expert Offloading
+[Arxiv'26.12] [How Predictable Is Expert Routing in MoE Models?](https://arxiv.org/abs/2612.13265)
+
 [Arxiv'25.02] [Accurate Expert Predictions in MoE Inference via Cross-Layer Gate](https://arxiv.org/abs/2502.12224v1)
 
 [Arxiv'25.02] [fMoE: Fine-Grained Expert Offloading for Large Mixture-of-Experts Serving](https://www.arxiv.org/abs/2502.05370)
